@@ -1,0 +1,2823 @@
+@media (max-width: 1440px) {
+ 
+
+  header {
+    height: 8rem;
+    width: 144rem;
+    padding: 0 4.8rem 0 4.8rem;
+  }
+
+  .lgimg {
+    height: 2.4rem;
+    width: 16.4rem;
+    padding-bottom: 0.2rem;
+  }
+
+  .nav-container {
+    height: 4.2rem;
+    width: 71rem;
+    gap: 4.8rem;
+  }
+
+  
+
+  .glav_hero {
+    height: 71.8rem;
+    width: 144rem;
+    padding: 4.8rem 7rem 9.6rem 7rem;
+  }
+
+  .left {
+    display: flex;
+    flex-direction: column;
+    flex: none;
+  }
+
+  .big_text {
+    font-size: 5.2rem;
+    line-height: 5.46rem;
+    height: 21.9rem;
+    width: 57.4rem;
+    margin: 0;
+  }
+
+  .under_text {
+    margin: 4rem 0 4rem 0;
+    height: 9.6rem;
+    width: 57rem;
+  }
+
+  .eat {
+    margin: 0;
+  }
+
+  .more {
+    margin: 0;
+    color: var(--second_text);
+    margin-left: 1rem;
+  }
+
+  .ava_container {
+    height: 4.8rem;
+    width: 57rem;
+    margin: 8rem 0 0 2rem;
+  }
+
+  .avatars {
+    margin: 0;
+  }
+
+  .right {
+    height: 56.5rem;
+    width: 57rem;
+  }
+
+  .coll {
+    margin: 0;
+  }
+
+
+
+  .how_work {
+    padding: 0;
+    margin-top: 8rem;
+  }
+
+  .titles {
+    padding: 0 12.5rem;
+    gap: 1.6rem;
+    width: 39rem;
+  }
+
+  .explain {
+    font-size: 4.4rem;
+    line-height: 5.2rem;
+  }
+
+  .steps {
+    height: 133rem;
+    width: 120rem;
+    max-width: 120rem;
+  }
+
+  .step {
+    padding: 4rem 0 4rem 12rem;
+  }
+
+  .step_img1:before {
+    top: 168rem;
+    left: 99rem;
+  }
+
+  .step.reverse {
+    padding-right: 0;
+  }
+
+  .step_img2::before {
+    top: 212rem;
+    right: 80rem;
+  }
+
+  .step_img3:before {
+    top: 260rem;
+    left: 99rem;
+  }
+
+ 
+
+  .recipes {
+    margin-top: 20rem;
+  }
+
+  .dishes {
+    gap: 3rem;
+    padding: 0 0 0 2rem;
+  }
+
+  .o_text {
+    padding: 9.6rem 0 4rem 6rem;
+  }
+
+  .bth_once {
+    width: 60rem;
+  }
+
+  .bth_once h2 {
+    font-size: 4.4rem;
+    font-weight: 700;
+    line-height: 5.28rem;
+    width: 60rem;
+  }
+
+
+  .left_side {
+    flex: none;
+  }
+
+  .f_p,
+  .t_p,
+  .s_p,
+  .fo_p {
+    width: 26rem;
+  }
+
+  .f_p h2,
+  .t_p h2,
+  .s_p h2,
+  .fo_p h2 {
+    width: inherit;
+  }
+
+  .fo_p {
+    margin: 8rem 0 8rem 10rem;
+  }
+
+  .t_p {
+    margin: 8rem 0 8rem 6rem;
+  }
+
+  .right_gallery {
+    height: 85.8rem;
+    width: 64.8rem;
+    margin: 22rem 0 0 0;
+  }
+
+  .gallery {
+    padding-right: 0;
+    grid-template-rows: repeat(4, 20rem);
+  }
+
+  .gallery div {
+    height: 19.4rem;
+    width: 19.4rem;
+  }
+
+
+  .price_block {
+    margin: 6rem 0 6rem 20rem;
+  }
+
+  .price h3 {
+    font-weight: medium;
+  }
+
+  .price_card {
+    margin: 0;
+  }
+
+  .tariffs {
+    margin: 2rem 0 2rem 0;
+  }
+
+  .dinner_free {
+    margin: 8rem auto 14rem auto;
+  }
+
+  .d_text h3 {
+    height: 9.8rem;
+    width: 62.9rem;
+  }
+
+  .dinner_img {
+    height: 58.4rem;
+    width: 37.8rem;
+    margin-left: 5.4rem;
+  }
+}
+
+@media (max-width: 1024px) {
+  header {
+    height: 7.2rem;
+    width: 102.4rem;
+    padding: 0 2.88rem 0 2.88rem;
+  }
+
+  .lgimg {
+    height: 2rem;
+    width: 14rem;
+  }
+
+
+  .glav_hero {
+    height: 65.021rem;
+    width: 102.4rem;
+    padding: 4.8rem 2rem 9.6rem 2rem;
+    gap: 4.318rem;
+  }
+
+  .left {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    height: 52rem;
+    width: 46.1rem;
+  }
+
+  .big_text {
+    font-size: 3.96rem;
+    height: 12.5rem;
+    width: 46.1rem;
+  }
+
+  .under_text {
+    height: 11.6rem;
+    width: 43.4rem;
+    font-size: 1.8rem;
+    line-height: 2.88rem;
+    margin: 4rem 0 2rem 0;
+  }
+
+  .eat {
+    height: 4.68rem;
+    width: 31.16rem;
+  }
+
+  .more {
+    height: 4.68rem;
+    width: 17.16rem;
+    margin-left: 0;
+  }
+
+  .ava_container {
+    display: flex;
+    flex-direction: row;
+    margin: 0;
+    height: 3.3rem;
+  }
+
+  .avatars {
+    display: inline-flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    height: 4.319rem;
+    width: 18.714rem;
+    margin: 0 0 0 2rem;
+  }
+
+  .first_img,
+  .second_img,
+  .third_img,
+  .fourth_img,
+  .fifth_img,
+  .sixth_img {
+    height: 4.319rem;
+    width: 4.319rem;
+  }
+
+  .deliveries {
+    display: inline-block;
+    font-size: 1.62rem;
+    line-height: 1.62rem;
+    height: 3.3rem;
+    width: 25.1rem;
+    margin: 1rem 0 0 -4rem;
+  }
+
+  .orange {
+    padding-right: 0.4rem;
+  }
+
+  .right {
+    height: 45.5rem;
+    width: 46.1rem;
+  }
+
+  .coll {
+    height: 45.545rem;
+    width: 46.161rem;
+  }
+
+
+  .titles {
+    padding: 0 2rem;
+    height: 6.838rem;
+    width: 102.4rem;
+  }
+
+  .explain {
+    font-size: 3.24rem;
+    line-height: 3.888rem;
+  }
+
+  .steps {
+    height: 111.244rem;
+    width: 102.4rem;
+    max-width: 108rem;
+  }
+
+  .step {
+    padding: 4rem 0 4rem 2rem;
+  }
+
+  .step_img1,
+  .step_img2,
+  .step_img3 {
+    width: 100%;
+    padding: 0;
+    display: flex;
+    justify-content: flex-end;
+    position: relative;
+  }
+
+  .step_img1 {
+    padding-left: 12rem;
+    width: max-content;
+  }
+
+  .step_img1:before {
+    top: 18rem;
+    left: 21rem;
+  }
+
+  .step_img2:before {
+    top: 17rem;
+    right: 2rem;
+  }
+
+  .step_img3 {
+    padding-left: 12rem;
+    width: max-content;
+  }
+
+  .step_img3:before {
+    top: 18rem;
+    left: 21rem;
+  }
+
+
+  .recipes {
+    margin-top: 40rem;
+  }
+
+  .dishes {
+    grid-template-columns: repeat(2, 1fr);
+    padding: 0 0 0 10rem;
+  }
+
+  .review_block {
+    height: 135.37rem;
+    width: 102.4rem;
+  }
+
+  .left_profiles {
+    height: 108.288rem;
+    width: 56.319rem;
+  }
+
+  .o_text {
+    height: 1.5rem;
+    width: 50.559rem;
+    font-size: 1.44rem;
+    font-weight: 500;
+    line-height: 1.44rem;
+    padding: 9.6rem 0 4rem 2rem;
+  }
+
+  .bth_once {
+    height: 11.7rem;
+    width: 50.559rem;
+    font-size: 3.24rem;
+    line-height: 3.888rem;
+    padding-left: 2rem;
+  }
+
+  .bth_once h2 {
+    font-size: 3.24rem;
+    line-height: 3.888rem;
+    width: 50.559rem;
+  }
+
+  .peoples {
+    height: 75.15rem;
+    width: 50.559rem;
+  }
+
+  .f_p,
+  .t_p,
+  .s_p,
+  .fo_p {
+    height: max-content;
+    width: 21.68rem;
+  }
+
+  .f_p {
+    margin: 4rem 0 4rem 2rem;
+  }
+
+  .t_p {
+    height: max-content;
+    margin: 12rem 0 12rem 2rem;
+  }
+
+  .s_p {
+    height: max-content;
+    margin: 4rem 0 4rem 6rem;
+  }
+
+  .fo_p {
+    height: max-content;
+    margin: 8rem 0 8rem 6rem;
+  }
+
+  .right_gallery {
+    height: 135.37rem;
+    width: 46.081rem;
+    margin: 4rem 0 4rem 12rem;
+  }
+
+  .gallery {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.3rem;
+    padding-right: 0;
+  }
+
+  .gallery div {
+    height: 18rem;
+    width: 18rem;
+  }
+
+  .gallery img {
+    height: 18rem;
+    width: 18rem;
+  }
+
+
+  .price_block {
+    margin: 10rem 0 10rem 4rem;
+    width: max-content;
+  }
+
+  .price_card {
+    margin: 0;
+    align-items: center;
+    justify-content: center;
+    width: 102.4rem;
+  }
+
+  .tariffs_text {
+    font-size: 1.44rem;
+    line-height: 2.3rem;
+  }
+
+  .tariffs {
+    height: 31.333rem;
+    width: 102.4rem;
+    margin: 2rem 0 24rem 0;
+  }
+
+  .t1,
+  .t2,
+  .t3,
+  .t4 {
+    width: 20.92rem;
+  }
+
+  .t2 {
+    padding-top: 12rem;
+  }
+
+  .t3 {
+    padding-top: 2rem;
+  }
+
+  .t4 {
+    padding-top: 14rem;
+  }
+
+  .t1 h2,
+  .t2 h2,
+  .t3 h2,
+  .t4 h2 {
+    font-size: 2.16rem;
+    line-height: 2.16rem;
+  }
+
+  .t1 h3 {
+    width: 20.6rem;
+  }
+
+  .t2 h3 {
+    width: 20.5rem;
+  }
+
+  .t3 h3 {
+    width: 20.4rem;
+  }
+
+  .t4 h3 {
+    width: 18.8rem;
+  }
+
+  .dinner_free {
+    height: 53.679rem;
+    width: 96.641rem;
+  }
+
+  .dinner_img {
+    height: 53.679rem;
+    width: 32.213rem;
+    margin-left: 1rem;
+  }
+
+  .d_text h2 {
+    width: 52.907rem;
+    font-size: 3.24rem;
+    line-height: 3.888rem;
+  }
+
+  .d_text h3 {
+    width: 52.907rem;
+    font-size: 1.62rem;
+    line-height: 2.916rem;
+  }
+
+  .form_container {
+    margin: 4rem 0 4rem 0;
+  }
+
+  .form {
+    height: 6.638rem;
+    width: 25.014rem;
+  }
+
+  #form_special {
+    height: 8.3rem;
+    width: 25.014rem;
+  }
+
+  .send {
+    height: 4.26rem;
+  }
+
+  .base {
+    padding: 4.8rem 2rem;
+  }
+
+  .second_column {
+    width: 19.272rem;
+  }
+
+  .third_column,
+  .fourth_column {
+    width: 12.847rem;
+  }
+
+  .fifth_column {
+    width: 15.128rem;
+  }
+}
+
+@media (max-width: 768px) {
+  
+
+  header {
+    height: 6.4rem;
+    width: 76.8rem;
+    padding: 0 2.559rem 0 2.559rem;
+  }
+
+  .lgimg {
+    height: 1.759rem;
+    width: 13.081rem;
+  }
+
+  .wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+    flex-direction: row-reverse;
+    top: -1.4rem;
+    right: 0;
+  }
+
+  .hamburger {
+    display: flex;
+    margin: 3rem 0 0 0;
+    visibility: visible;
+    font-size: 2.6rem;
+    cursor: pointer;
+    z-index: 10;
+  }
+
+  .nav-container {
+    display: none;
+    width: 76.8rem;
+  }
+
+  #mob_menu:checked ~ .nav-container {
+    display: flex;
+    position: absolute;
+    top: 7.4rem;
+    left: -17rem;
+    flex-direction: column;
+    background-color: var(--white);
+    visibility: visible;
+    height: 32rem;
+    width: 20rem;
+    padding: 2rem 0 2rem 0;
+    border-bottom-left-radius: 1rem;
+    border-bottom-right-radius: 1rem;
+  }
+
+  #mob_menu:checked ~ .hamburger::before {
+    content: "✕";
+    font-size: 2.6rem;
+  }
+
+  #mob_menu:checked ~ .hamburger {
+    content: "";
+    font-size: 0;
+  }
+
+  #mob_menu:checked ~ .hamburger::before {
+    font-size: 3rem;
+  }
+
+  .bth {
+    height: max-content;
+    width: max-content;
+    padding: 1rem 2rem;
+  }
+
+
+  .glav_hero {
+    height: 84.192rem;
+    width: 76.8rem;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    padding: 4.8rem 2rem 9.6rem 7rem;
+  }
+
+  .left {
+    flex-direction: column;
+    height: max-content;
+    width: max-content;
+  }
+
+  .big_text {
+    text-align: center;
+    height: 7.4rem;
+    width: 64rem;
+    font-size: 3.52rem;
+    line-height: 3.696rem;
+    font-weight: 700;
+    margin: 0 0 2rem 0;
+  }
+
+  .under_text {
+    text-align: center;
+    font-size: 1.6rem;
+    height: 5.2rem;
+    width: 64rem;
+    line-height: 2.56rem;
+    font-weight: 400;
+    margin: 0 0 4rem 0;
+  }
+
+  .gl_hero_bth {
+    margin: 3rem 0 4rem 7rem;
+    gap: 2rem;
+  }
+
+  .ava_container {
+    height: 3.839rem;
+    width: 64rem;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .avatars {
+    height: 3.839rem;
+    width: 16.634rem;
+    margin: 0;
+  }
+
+  .deliveries {
+    height: 1.5rem;
+    width: max-content;
+    font-size: 1.44rem;
+    line-height: 1.44rem;
+    margin: 2rem 0 0 0;
+  }
+
+  .right {
+    height: 38.088rem;
+    width: 64rem;
+    align-items: center;
+  }
+
+  .coll {
+    height: 37.888rem;
+    width: 38.4rem;
+  }
+
+
+  .recomend {
+    height: 7.038rem;
+    width: 76.8rem;
+    padding-top: 14rem;
+  }
+
+  .r_text {
+    font-size: 1.12rem;
+    line-height: 1.12rem;
+  }
+
+  .crunch,
+  .b_i,
+  .times,
+  .forbes,
+  .usa_today {
+    height: 1.919rem;
+  }
+
+  .crunch {
+    width: 13.478rem;
+  }
+
+  .b_i {
+    width: 6.044rem;
+  }
+
+  .times {
+    width: 14.606rem;
+  }
+
+  .forbes {
+    width: 7.339rem;
+  }
+
+  .usa_today {
+    width: 10.264rem;
+  }
+
+
+  .how_work {
+    font-size: 1.28rem;
+    width: 76.8rem;
+  }
+
+  .titles {
+    width: 76.8rem;
+  }
+
+  .hw_text {
+    width: 71.68rem;
+  }
+
+  .explain {
+    height: 7rem;
+    width: 71.68rem;
+    font-size: 2.88rem;
+    line-height: 3.456rem;
+  }
+
+  .steps {
+    width: 76.8rem;
+    flex-direction: column;
+    margin-top: 4rem;
+  }
+
+  .steps {
+    width: 76.8rem;
+    align-items: center;
+    justify-content: center;
+    margin-top: 4rem;
+  }
+
+  .step {
+    align-items: center;
+    justify-content: center;
+    padding: 8rem 0 4rem 2rem;
+    width: 76.8rem;
+  }
+
+  .step.reverse {
+    padding-right: 2rem;
+  }
+
+  .text {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+
+  .text > h2 {
+    font-size: 5.92rem;
+    line-height: 5.92rem;
+  }
+
+  .text > h3 {
+    font-size: 1.92rem;
+    line-height: 1.92rem;
+    width: 33.92rem;
+  }
+
+  .text > p {
+    font-size: 1.44rem;
+    line-height: 2.592rem;
+    width: 33.92rem;
+  }
+
+  .step_img1,
+  .step_img2,
+  .step_img3 {
+    width: 100%;
+    padding: 0;
+    display: flex;
+    justify-content: flex-end;
+    position: relative;
+  }
+
+  .step_img1 img,
+  .step_img2 img,
+  .step_img3 img {
+    height: 24.009rem;
+    width: 11.872rem;
+  }
+
+  .step_img1:after {
+    height: 15.264rem;
+    width: 15.264rem;
+    left: -13rem;
+	top:-3rem;
+  }
+
+  .step_img1:before {
+    top: 3rem;
+    left: 10rem;
+    height: 20.353rem;
+    width: 20.353rem;
+  }
+
+  .step_img2:before {
+    top: 1rem;
+    right: 11rem;
+    height: 20.353rem;
+    width: 20.353rem;
+  }
+
+  .step_img2::after {
+    top: -5rem;
+    left: -14rem;
+    height: 15.264rem;
+    width: 15.264rem;
+  }
+
+  .step_img3:after {
+    height: 15.264rem;
+    width: 15.264rem;
+    left: -13rem;
+    top: -3rem;
+  }
+
+  .step_img3:before {
+    top: 3rem;
+    left: 10rem;
+    height: 20.353rem;
+    width: 20.353rem;
+  }
+
+  .recipes {
+    margin-top: 10rem;
+    width: 76.8rem;
+  }
+
+  .recipes_text > h3 {
+    font-size: 1.28rem;
+    line-height: 1.28rem;
+    height: 1.3rem;
+    width: max-content;
+  }
+
+  .recipes_text > h2 {
+    height: 7rem;
+    width: 71.5rem;
+    font-size: 2.88rem;
+    line-height: 3.456rem;
+  }
+
+  .dishes {
+    padding: 0;
+    width: 76.8rem;
+    place-items: center;
+    grid-template-columns: repeat(2, 21.333rem);
+    gap: 8rem;
+  }
+
+  .dish1,
+  .dish2,
+  .dish3 {
+    height: 38.999rem;
+    width: 21.333rem;
+  }
+
+  .d1_img,
+  .d2_img,
+  .d3_img {
+    height: 14.233rem;
+    width: 21.333rem;
+  }
+
+  .dish_h3 {
+    height: 1.64rem;
+    width: 16.213rem;
+    margin-bottom: 4rem;
+  }
+
+  .dish_h3 h3 {
+    font-size: 0.96rem;
+  }
+
+  .dish_h2 h2 {
+    font-size: 1.92rem;
+    line-height: 1.92rem;
+  }
+
+  .list p {
+    font-size: 1.44rem;
+    line-height: 1.44rem;
+  }
+
+  .calories img,
+  .nutri img,
+  .rating img {
+    height: 1.919rem;
+    width: 1.919rem;
+  }
+
+  .dish_h3_vegan {
+    height: 1.64rem;
+    width: 7.08rem;
+    font-size: 0.96rem;
+    line-height: 0.96rem;
+  }
+
+  .dish_h3_paleo {
+    height: 1.64rem;
+    width: 4.68rem;
+    font-size: 0.96rem;
+    line-height: 0.96rem;
+  }
+
+  .plus {
+    width: 21.333rem;
+  }
+
+  .plus h3 {
+    font-size: 1.92rem;
+    line-height: 2.3rem;
+    font-weight: 700;
+  }
+
+  .diets div {
+    font-size: 1.44rem;
+    line-height: 1.728rem;
+    font-weight: 400;
+    margin: 1.4rem 0;
+  }
+
+  .mark {
+    height: 2.4rem;
+    width: 2.4rem;
+  }
+
+  .all_receipes {
+    width: 76.8rem;
+  }
+
+  /* REVIEWS */
+
+  .review_block {
+    height: 101.235rem;
+    width: 76.8rem;
+    flex-direction: column;
+  }
+
+  .o_text {
+    font-size: 1.28rem;
+    line-height: 1.28rem;
+    font-weight: 500;
+    padding: 6rem 0 4rem 2rem;
+  }
+
+  .bth_once {
+    height: 7rem;
+    width: 71.68rem;
+  }
+
+  .bth_once h2 {
+    font-size: 2.88rem;
+    line-height: 3.456rem;
+    width: 71.68rem;
+  }
+
+  .peoples {
+    height: 48.722rem;
+    width: 71.68rem;
+  }
+
+  .f_p,
+  .t_p,
+  .s_p,
+  .fo_p {
+    height: max-content;
+    width: max-content;
+  }
+
+  .dave,
+  .steve,
+  .ben,
+  .hanna {
+    height: 5.119rem;
+    width: 5.119rem;
+  }
+
+  .f_p h2,
+  .s_p h2,
+  .t_p h2,
+  .fo_p h2 {
+    font-size: 1.44rem;
+    width: 32.641rem;
+  }
+
+  .f_p h3,
+  .s_p h3,
+  .t_p h3,
+  .fo_p h3 {
+    font-size: 1.28rem;
+    line-height: 1.28rem;
+    width: 32.641rem;
+  }
+
+  .t_p {
+    margin: 1rem 0 4rem 2rem;
+  }
+
+  .fo_p {
+    margin: -2rem 0 0 6rem;
+  }
+
+  .right_gallery {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 26.455rem;
+    width: 76.8rem;
+    margin: 10rem 0 10rem 0;
+  }
+
+  .gallery {
+    height: 26.455rem;
+    width: max-content;
+    grid-template-columns: repeat(6, 11.306rem);
+    grid-template-rows: repeat(2, 11.306rem);
+    gap: 1rem;
+  }
+
+  .gallery div {
+    height: 11.306rem;
+    width: 11.306rem;
+  }
+
+  .gallery img {
+    height: 11.306rem;
+    width: 11.306rem;
+  }
+
+  .price h3 {
+    font-size: 1.28rem;
+    line-height: 1.28rem;
+    height: 1.3rem;
+    width: 71.68rem;
+  }
+
+  .eat_fine h2 {
+    font-size: 2.88rem;
+    line-height: 3.456rem;
+    height: 3.5rem;
+    width: 71.68rem;
+  }
+
+  /* PRICE */
+
+  .price_block {
+    height: 6.159rem;
+    width: max-content;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .price_card {
+    align-items: center;
+    justify-content: center;
+    height: 54.032rem;
+    width: 76.8rem;
+    margin: 0;
+  }
+
+  .p_card1,
+  .p_card2 {
+    height: 54.032rem;
+    width: 25.439rem;
+  }
+
+  .p_card1 h3,
+  .p_card2 h3 {
+    font-size: 1.6rem;
+    line-height: 1.6rem;
+    font-weight: 600;
+  }
+
+  .ruble_value {
+    font-size: 4.96rem;
+    line-height: 4.96rem;
+    margin-bottom: 0;
+  }
+
+  .ruble {
+    font-size: 2.4rem;
+    line-height: 2.4rem;
+  }
+
+  .p_card1 h4,
+  .p_card2 h4 {
+    font-size: 1.28rem;
+    line-height: 2.048rem;
+    height: 4.1rem;
+    width: 21.68rem;
+  }
+
+  .ac {
+    top: 6rem;
+    left: 8.4rem;
+  }
+
+  .roster {
+    margin: 2rem 0 0 0;
+  }
+
+  .roster p {
+    font-size: 1.44rem;
+    line-height: 1.728rem;
+    width: 18rem;
+    text-indent: 0;
+    padding-left: 0.25rem;
+  }
+
+  .eat2 {
+    height: 7.36rem;
+    width: 17.68rem;
+	font-size:1.7rem;
+    margin-top: 0;
+  }
+
+  /* TARIFFS */
+
+  .tariffs_text {
+    font-size: 1.28rem;
+    line-height: 2.048rem;
+    width: 71.681rem;
+    text-align: center;
+    padding-left: 6rem;
+  }
+
+  .t_circle {
+    height: 5.119rem;
+    width: 5.119rem;
+    padding: 1.4rem;
+  }
+
+  .tariffs {
+    height: 33.064rem;
+    width: 76.8rem;
+  }
+
+  .t1,
+  .t2,
+  .t3 {
+    width: 14.967rem;
+  }
+
+  .t2 {
+    padding-top: 6rem;
+  }
+
+  .t3 {
+   
+  }
+
+  .t4 {
+    width: 15.264rem;
+    padding-top: 5rem;
+  }
+
+  .t1 h2,
+  .t2 h2,
+  .t3 h2,
+  .t4 h2 {
+    font-size: 1.92rem;
+    line-height: 1.92rem;
+  }
+
+  .t1 h2 {
+    width: 10.8rem;
+  }
+
+  .t2 h2 {
+    width: 13.9rem;
+  }
+
+  .t3 h2 {
+    width: 12.1rem;
+  }
+
+  .t4 h2 {
+    width: 15.3rem;
+  }
+
+  .t1 h3,
+  .t2 h3,
+  .t3 h3,
+  .t4 h3 {
+    font-size: 1.44rem;
+    line-height: 2.592rem;
+  }
+
+  .t1 h3 {
+    width: 14.8rem;
+  }
+
+  .t2 h3 {
+    width: 13.5rem;
+  }
+
+  .t3 h3 {
+    width: 13.8rem;
+  }
+
+  .t4 h3 {
+    width: 15.1rem;
+  }
+
+  /* DINNER */
+
+  .mobile_container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 76.8rem;
+  }
+
+  .dinner_free {
+    height: 63.526rem;
+    width: 71.681rem;
+    margin: 8rem 0 14rem 0;
+  }
+
+  .d_text {
+    padding: 0 0 0 4rem;
+  }
+
+  .d_text h2 {
+    font-size: 2.88rem;
+    line-height: 3.456rem;
+    width: 32.768rem;
+    font-weight: 700;
+  }
+
+  .d_text h3 {
+    font-size: 1.44rem;
+    line-height: 2.592rem;
+    width: 32.768rem;
+  }
+
+  .form_container {
+    grid-template-columns: 0;
+    gap: 1rem;
+  }
+
+  .form {
+    font-size: 1.28rem;
+    line-height: 1.28rem;
+  }
+
+  .form input {
+    height: 3.819rem;
+    width: 32.768rem;
+  }
+
+  .send {
+    height: 3.819rem;
+    width: 32.768rem;
+    margin-top: 0;
+  }
+
+  .dinner_img {
+    height: 63.526rem;
+    width: 28.673rem;
+    margin-left: 6.2rem;
+  }
+
+  /* FOOTER */
+
+  footer {
+    width: 76.8rem;
+  }
+
+  .base p {
+    font-size: 1.28rem;
+    line-height: 1.28rem;
+    width: 10rem;
+  }
+
+  .base h2 {
+    font-size: 1.44rem;
+    line-height: 1.44rem;
+  }
+
+  .base h3 {
+    font-size: 1.44rem;
+    line-height: 1.44rem;
+    width: 12rem;
+  }
+
+  .first_column {
+    width: 14rem;
+  }
+
+  .second_column {
+    width: 9rem;
+  }
+
+  .third_column {
+    width: 6rem;
+  }
+
+  .fourth_column {
+    width: 10rem;
+  }
+
+  .fifth_column {
+    width: 12rem;
+  }
+}
+
+@media (max-width: 412px) {
+  /* HEADER */
+
+  header {
+    height: 6.4rem;
+    width: 41.2rem;
+    padding: 0 2.559rem 0 2.559rem;
+  }
+
+  .logo {
+    height: 1.959rem;
+    width: 13.081rem;
+  }
+
+  .lgimg {
+    height: 1.759rem;
+    width: 13.081rem;
+  }
+
+  .wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+    flex-direction: row-reverse;
+    top: -1.4rem;
+    right: 0;
+  }
+
+  .hamburger {
+    display: flex;
+    margin: 2.6rem 0 0 0;
+    visibility: visible;
+    font-size: 2rem;
+    cursor: pointer;
+    z-index: 10;
+  }
+
+  .nav-container {
+    display: none;
+    width: 41.2rem;
+  }
+
+  #mob_menu:checked ~ .nav-container {
+    display: flex;
+    position: absolute;
+    top: 6.8rem;
+    left: -11rem;
+    flex-direction: column;
+    background-color: var(--white);
+    visibility: visible;
+    font-size: 1.44rem;
+    height: 23rem;
+    width: 14rem;
+    padding: 1rem 0 0 0;
+    gap: 3rem;
+    border-bottom-left-radius: 1rem;
+    border-bottom-right-radius: 1rem;
+  }
+
+  #mob_menu:checked ~ .hamburger::before {
+    content: "✕";
+    font-size: 2rem;
+  }
+
+  #mob_menu:checked ~ .hamburger {
+    content: "";
+    font-size: 0;
+  }
+
+  #mob_menu:checked ~ .hamburger::before {
+    font-size: 2rem;
+  }
+
+  .bth {
+    height: 4rem;
+    width: 12rem;
+    font-size: 1.44rem;
+    padding: 1rem 1rem;
+  }
+
+  /* HERO */
+
+  .glav_hero {
+    height: 87.792rem;
+    width: 41.2rem;
+    padding: 4rem 0 4rem 3rem;
+  }
+
+  .big_text {
+    font-size: 3.52rem;
+    line-height: 3.596rem;
+    width: 36.081rem;
+  }
+
+  .under_text {
+    line-height: 2.56rem;
+    width: 36.081rem;
+    margin: 8rem 0 4rem 0;
+  }
+
+  .gl_hero_bth {
+    margin: 3rem 0 4rem 4rem;
+    flex-direction: column;
+  }
+
+  .eat {
+    height: 5.44rem;
+    width: 27.36rem;
+    font-size: 1.6rem;
+  }
+
+  .more {
+    height: 5.44rem;
+    width: 14.96rem;
+    margin-left: 6rem;
+    font-size: 1.6rem;
+  }
+
+  .ava_container {
+    height: 3.839rem;
+    width: 36.081rem;
+  }
+
+  .avatars {
+    margin: 0 0 0 1rem;
+  }
+
+  .first_img,
+  .second_img,
+  .third_img,
+  .fourth_img,
+  .fifth_img,
+  .sixth_img {
+    height: 3.839rem;
+    width: 3.839rem;
+    margin-left: -1rem;
+  }
+
+  .deliveries {
+    margin: 0 0 0 0.7rem;
+    text-align: center;
+    font-size: 1.44rem;
+    width: 18.232rem;
+  }
+
+  .orange {
+    padding-right: 0;
+  }
+
+  .right {
+    align-items: flex-start;
+    width: 36.08rem;
+  }
+
+  .coll {
+    height: 26.742rem;
+    width: 29.305rem;
+    margin-left: 4rem;
+  }
+
+  /*  RECOMEND & INFO */
+
+  .recomend {
+    height: 4.078rem;
+    width: 41.2rem;
+    margin-top: 6rem;
+    padding: 0;
+  }
+
+  .r_text {
+    font-size: 1.12rem;
+    line-height: 1.12rem;
+  }
+
+  .rec_images {
+    height: 0.959rem;
+    width: 36.08rem;
+  }
+
+  .crunch,
+  .b_i,
+  .times,
+  .forbes,
+  .usa_today {
+    height: 0.959rem;
+    margin: 2.4rem 0 4rem 1rem;
+  }
+
+  .crunch {
+    width: 6.739rem;
+  }
+
+  .b_i {
+    width: 3.022rem;
+  }
+
+  .times {
+    width: 7.303rem;
+  }
+
+  .forbes {
+    width: 3.669rem;
+  }
+
+  .usa_today {
+    width: 5.131rem;
+  }
+
+  /* HOW WORK */
+
+  .how_work {
+    height: 13.06rem;
+    width: 41.2rem;
+  }
+
+  .titles {
+    width: 41.2rem;
+  }
+
+  .hw_text {
+    font-size: 1.28rem;
+    line-height: 1.28rem;
+    width: 36.08rem;
+  }
+
+  .explain {
+    font-size: 2.88rem;
+    line-height: 3.456rem;
+    width: 36.08rem;
+  }
+
+  .steps {
+    width: 41.2rem;
+    margin-top: 40rem;
+  }
+
+  .step {
+    flex-direction: column-reverse;
+    align-items: center;
+    justify-content: center;
+    padding: 8rem 0 0 0;
+    width: 41.2rem;
+  }
+
+  .text {
+    margin-top: 2rem;
+    width: 36.081rem;
+  }
+
+  .text > h3 {
+    line-height: 2.3rem;
+    width: 36.081rem;
+  }
+
+  .text > p {
+    width: 36.081rem;
+  }
+
+  .step_img1 img,
+  .step_img2 img,
+  .step_img3 img {
+    height: 23.981rem;
+    width: 11.858rem;
+  }
+
+  .step_img1 {
+    display: grid;
+    justify-content: center;
+    padding: 0;
+    margin: 0;
+    height: 23.981rem;
+    width: 41.2rem;
+  }
+
+  .step_img1::before,
+  .step_img2::before,
+  .step_img3:before {
+    height: 20.328rem;
+    width: 20.328rem;
+  }
+
+  .step_img1::after,
+  .step_img2::after,
+  .step_img3:after {
+    height: 15.246rem;
+    width: 15.246rem;
+  }
+
+  .step_img1::after {
+    top: -11rem;
+    left: 5.7rem;
+  }
+
+  .step_img1::before {
+    top: 13rem;
+    left: 17.6rem;
+  }
+
+  .step.reverse {
+    flex-direction: column-reverse;
+    width: 41.2rem;
+    padding-right: 0;
+    margin-top: 0;
+  }
+
+  .step_img2 {
+    display: grid;
+    justify-content: center;
+    padding: 0;
+    margin: 0;
+    height: 23.981rem;
+    width: 41.2rem;
+  }
+
+  .step_img2::after {
+    top: -11rem;
+    left: 6rem;
+  }
+
+  .step_img2:before {
+    top: 13rem;
+    right: 1rem;
+  }
+
+  .step_img3 {
+    display: grid;
+    justify-content: center;
+    padding: 0;
+    margin: 0;
+    height: 23.981rem;
+    width: 41.2rem;
+  }
+
+  .step_img3:after {
+    top: -11rem;
+    left: 5.6rem;
+  }
+
+  .step_img3:before {
+    top: 13rem;
+    left: 17.6rem;
+  }
+
+  /* RECIPES */
+
+  .recipes {
+    margin-top: 50rem;
+    width: 41.2rem;
+  }
+
+  .recipes_text > h3 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.28rem;
+    line-height: 1.28rem;
+    width: 36.08rem;
+    margin-bottom: 2rem;
+  }
+
+  .recipes_text > h2 {
+    width: 36.08rem;
+  }
+
+  /* DISHES */
+
+  .dishes {
+    grid-template-columns: repeat(1, 1fr);
+    padding: 0;
+    gap: 4rem;
+    margin-bottom: 2rem;
+    width: 41.2rem;
+  }
+
+  .dish1,
+  .dish2,
+  .dish3 {
+    height: 43.398rem;
+    width: 36.08rem;
+  }
+
+  .d1_img,
+  .d2_img,
+  .d3_img {
+    height: 22.602rem;
+    width: 36.08rem;
+  }
+
+  .dish_h3 {
+    margin-bottom: 3rem;
+  }
+
+  .dish_h3 h3 {
+    height: 1.64rem;
+    width: 10.38rem;
+    font-size: 0.96rem;
+    line-height: 0.96rem;
+  }
+
+  .dish_h2 h2 {
+    font-size: 1.92rem;
+    line-height: 1.92rem;
+  }
+
+  .plus {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .diets {
+    margin-left: -12rem;
+  }
+
+  .all_receipes {
+    font-size: 1.44rem;
+    line-height: 1.44rem;
+    width: 41.2rem;
+  }
+
+  /* REVIEWS */
+
+  .review_block {
+    height: 147.443rem;
+    width: 41.2rem;
+  }
+
+  .o_text {
+    width: 36.08rem;
+  }
+
+  .bth_once {
+    width: 36.08rem;
+  }
+
+  .bth_once h2 {
+    width: 36.08rem;
+  }
+
+  .left_side,
+  .right_side {
+    display: contents;
+  }
+
+  .peoples {
+    flex-direction: column;
+    width: 36.08rem;
+  }
+
+  .left_profiles {
+    width: 41.2rem;
+  }
+
+  .f_p {
+    order: 1;
+    margin: 4rem 0 0 2rem;
+  }
+
+  .s_p {
+    order: 2;
+    margin: 0 0 0 2rem;
+  }
+
+  .t_p {
+    order: 3;
+    margin: 0 0 0 2rem;
+  }
+
+  .fo_p {
+    order: 4;
+    margin: 0 0 0 2rem;
+  }
+
+  .gallery {
+    height: 29.65rem;
+    width: max-content;
+    grid-template-columns: repeat(4, 8.391rem);
+    grid-template-rows: repeat(3, 8.391rem);
+    gap: 1rem;
+  }
+
+  .right_gallery {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 29.65rem;
+    width: 41.2rem;
+    margin: 54rem 0 0 0;
+  }
+
+  .gallery div {
+    height: 8.391rem;
+    width: 8.391rem;
+  }
+
+  .gallery img {
+    height: 8.391rem;
+    width: 8.391rem;
+  }
+
+  /* PRICE */
+
+  .price_block {
+    height: 9.586rem;
+    width: 41.2rem;
+    margin: 10rem 0 10rem 0;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .price h3 {
+    width: 36.08rem;
+  }
+
+  .eat_fine {
+    width: 36.08rem;
+  }
+
+  .eat_fine h2 {
+    height: 7rem;
+    width: 36.08rem;
+  }
+
+  .price_card {
+    flex-direction: column;
+    height: 106.781rem;
+    width: 41.2rem;
+    margin: 0;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .p_card1,
+  .p_card2 {
+    height: 51.512rem;
+    width: 36.08rem;
+  }
+
+  .ac {
+    top: 8rem;
+    left: 13rem;
+  }
+
+  .p_card1 h4,
+  .p_card2 h4 {
+    width: 23.7rem;
+  }
+
+  .roster {
+    margin: 0 0 2rem 0;
+  }
+
+  .eat2 {
+    height: 7.04rem;
+    width: 26.122rem;
+  }
+
+  /* TARIFFS */
+
+  .tariffs_text {
+    width: 36.081rem;
+  }
+
+  .tariffs {
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    height: 86.268rem;
+    width: 41.2rem;
+    margin: 8rem 0 14rem 0;
+    gap: 4rem;
+  }
+
+  .t_circle {
+    height: 5.119rem;
+    width: 5.119rem;
+    font-size: 2.559rem;
+    padding: 1.3rem;
+  }
+
+  .t1,
+  .t2,
+  .t3,
+  .t4 {
+    width: 36.08rem;
+  }
+
+  .t1 h2,
+  .t2 h2,
+  .t3 h2,
+  .t4 h2 {
+    width: 36.081rem;
+  }
+
+  .t2,
+  .t4 {
+    padding-top: 0;
+  }
+
+  .t1 h3,
+  .t2 h3,
+  .t3 h3,
+  .t4 h3 {
+    width: 36.081rem;
+  }
+
+  /* DINNER */
+
+  .mobile_container {
+    width: 41.2rem;
+  }
+
+  .dinner_free {
+    height: 89.807rem;
+    width: 36.081rem;
+    flex-direction: column-reverse;
+  }
+
+  .dinner_img {
+    margin-left: 0;
+    border-top-right-radius: 1.1rem;
+    border-top-left-radius: 1.1rem;
+    border-bottom-right-radius: 0;
+    height: 25.6rem;
+    width: 36.081rem;
+  }
+
+  .d_text {
+    padding: 4rem 0 2rem 1rem;
+  }
+
+  .d_text h2 {
+    margin-bottom: 2.2rem;
+    width: 30.961rem;
+  }
+
+  .d_text h3 {
+    margin-bottom: 3rem;
+    width: 30.961rem;
+  }
+
+  .form_container {
+    margin: 6rem 0 0 0;
+  }
+
+  .form input {
+    height: 3.619rem;
+    width: 30.961rem;
+  }
+
+  .send {
+    height: 5.74rem;
+    width: 30.968rem;
+  }
+
+  /* FOOTER */
+
+  footer {
+    height: 61.08rem;
+    width: 41.2rem;
+  }
+
+  .base {
+    grid-template-columns: repeat(3, 8.734rem);
+    grid-template-rows: repeat(2, 15.22rem);
+    margin: 10rem 0 0 0rem;
+    padding: 4.8rem 5rem;
+    gap: 2rem;
+  }
+
+  .base p {
+    width: 12.5rem;
+  }
+
+  .third_column {
+    order: 1;
+    margin-right: 5rem;
+  }
+
+  .fourth_column {
+    order: 2;
+    margin-right: 4rem;
+  }
+
+  .fifth_column {
+    order: 3;
+  }
+
+  .third_column,
+  .fourth_column,
+  .fifth_column {
+    height: 21.915rem;
+    width: 8.734rem;
+  }
+
+  .first_column {
+    order: 4;
+    height: 14.768rem;
+    width: 15.02rem;
+    margin: 4rem 0 0 6rem;
+  }
+
+  .second_column {
+    order: 5;
+    height: 14.759rem;
+    width: 15.022rem;
+    margin: 4rem 0 0 20rem;
+  }
+}
+
+@media (max-width: 390px) {
+  /* HEADER */
+
+  header {
+    height: 6.4rem;
+    width: 39rem;
+    padding: 0 2.559rem 0 2.559rem;
+  }
+
+  .logo {
+    height: 1.959rem;
+    width: 13.081rem;
+  }
+
+  .lgimg {
+    height: 1.759rem;
+    width: 13.081rem;
+  }
+
+  .wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+    flex-direction: row-reverse;
+    top: -1.4rem;
+    right: 0;
+  }
+
+  .hamburger {
+    display: flex;
+    margin: 2.6rem 0 0 0;
+    visibility: visible;
+    font-size: 2rem;
+    cursor: pointer;
+    z-index: 10;
+  }
+
+  .nav-container {
+    display: none;
+    width: 39rem;
+  }
+
+  #mob_menu:checked ~ .nav-container {
+    display: flex;
+    position: absolute;
+    top: 6.8rem;
+    left: -11rem;
+    flex-direction: column;
+    background-color: var(--white);
+    visibility: visible;
+    font-size: 1.44rem;
+    height: 23rem;
+    width: 14rem;
+    padding: 1rem 0 0 0;
+    gap: 3rem;
+    border-bottom-left-radius: 1rem;
+    border-bottom-right-radius: 1rem;
+  }
+
+  #mob_menu:checked ~ .hamburger::before {
+    content: "✕";
+    font-size: 2rem;
+  }
+
+  #mob_menu:checked ~ .hamburger {
+    content: "";
+    font-size: 0;
+  }
+
+  #mob_menu:checked ~ .hamburger::before {
+    font-size: 2rem;
+  }
+
+  .bth {
+    height: 4rem;
+    width: 12rem;
+    font-size: 1.44rem;
+    padding: 1rem 1rem;
+  }
+
+  /* HERO */
+
+  .glav_hero {
+    height: 87.792rem;
+    width: 39rem;
+    padding: 4rem 0 4rem 3rem;
+  }
+
+  .big_text {
+    font-size: 3.52rem;
+    line-height: 3.596rem;
+    width: 33.881rem;
+  }
+
+  .under_text {
+    line-height: 2.56rem;
+    width: 33.881rem;
+    margin: 8rem 0 4rem 0;
+  }
+
+  .gl_hero_bth {
+    margin: 3rem 0 4rem 4rem;
+    flex-direction: column;
+  }
+
+  .eat {
+    height: 5.44rem;
+    width: 25.16rem;
+    font-size: 1.6rem;
+  }
+
+  .more {
+    height: 5.44rem;
+    width: 12.76rem;
+    margin-left: 6rem;
+    font-size: 1.6rem;
+  }
+
+  .ava_container {
+    height: 3.839rem;
+    width: 33.881rem;
+  }
+
+  .avatars {
+    margin: 0 0 0 1rem;
+  }
+
+  .first_img,
+  .second_img,
+  .third_img,
+  .fourth_img,
+  .fifth_img,
+  .sixth_img {
+    height: 3.839rem;
+    width: 3.839rem;
+    margin-left: -1rem;
+  }
+
+  .deliveries {
+    margin: 0 0 0 0.7rem;
+    text-align: center;
+    font-size: 1.44rem;
+    width: 16.032rem;
+  }
+
+  .orange {
+    padding-right: 0;
+  }
+
+  .right {
+    align-items: flex-start;
+    width: 33.88rem;
+  }
+
+  .coll {
+    height: 26.742rem;
+    width: 27.105rem;
+    margin-left: 4rem;
+  }
+
+  /*  RECOMEND & INFO */
+
+  .recomend {
+    height: 4.078rem;
+    width: 39rem;
+    margin-top: 6rem;
+    padding: 0;
+  }
+
+  .r_text {
+    font-size: 1.12rem;
+    line-height: 1.12rem;
+  }
+
+  .rec_images {
+    height: 0.959rem;
+    width: 33.88rem;
+  }
+
+  .crunch,
+  .b_i,
+  .times,
+  .forbes,
+  .usa_today {
+    height: 0.959rem;
+    margin: 2.4rem 0 4rem 1rem;
+  }
+
+  .crunch {
+    width: 6.739rem;
+  }
+
+  .b_i {
+    width: 3.022rem;
+  }
+
+  .times {
+    width: 7.303rem;
+  }
+
+  .forbes {
+    width: 3.669rem;
+  }
+
+  .usa_today {
+    width: 5.131rem;
+  }
+
+  /* HOW WORK */
+
+  .how_work {
+    height: 13.06rem;
+    width: 39rem;
+  }
+
+  .titles {
+    width: 39rem;
+  }
+
+  .hw_text {
+    font-size: 1.28rem;
+    line-height: 1.28rem;
+    width: 33.88rem;
+  }
+
+  .explain {
+    font-size: 2.88rem;
+    line-height: 3.456rem;
+    width: 33.88rem;
+  }
+
+  .steps {
+    width: 39rem;
+    margin-top: 40rem;
+  }
+
+  .step {
+    flex-direction: column-reverse;
+    align-items: center;
+    justify-content: center;
+    padding: 8rem 0 0 0;
+    width: 39rem;
+  }
+
+  .text {
+    margin-top: 2rem;
+    width: 33.881rem;
+  }
+
+  .text > h3 {
+    line-height: 2.3rem;
+    width: 33.881rem;
+  }
+
+  .text > p {
+    width: 33.881rem;
+  }
+
+  .step_img1 img,
+  .step_img2 img,
+  .step_img3 img {
+    height: 23.981rem;
+    width: 11.858rem;
+  }
+
+  .step_img1 {
+    display: grid;
+    justify-content: center;
+    padding: 0;
+    margin: 0;
+    height: 23.981rem;
+    width: 39rem;
+  }
+
+  .step_img1::before,
+  .step_img2::before,
+  .step_img3:before {
+    height: 20.328rem;
+    width: 20.328rem;
+  }
+
+  .step_img1::after,
+  .step_img2::after,
+  .step_img3:after {
+    height: 15.246rem;
+    width: 15.246rem;
+  }
+
+  .step_img1::after {
+    top: -11rem;
+    left: 5.7rem;
+  }
+
+  .step_img1::before {
+    top: 13rem;
+    left: 17.6rem;
+  }
+
+  .step.reverse {
+    flex-direction: column-reverse;
+    width: 39rem;
+    padding-right: 0;
+    margin-top: 0;
+  }
+
+  .step_img2 {
+    display: grid;
+    justify-content: center;
+    padding: 0;
+    margin: 0;
+    height: 23.981rem;
+    width: 39rem;
+  }
+
+  .step_img2::after {
+    top: -11rem;
+    left: 6rem;
+  }
+
+  .step_img2:before {
+    top: 13rem;
+    right: 1rem;
+  }
+
+  .step_img3 {
+    display: grid;
+    justify-content: center;
+    padding: 0;
+    margin: 0;
+    height: 23.981rem;
+    width: 39rem;
+  }
+
+  .step_img3:after {
+    top: -11rem;
+    left: 5.6rem;
+  }
+
+  .step_img3:before {
+    top: 13rem;
+    left: 17.6rem;
+  }
+
+  /* RECIPES */
+
+  .recipes {
+    margin-top: 50rem;
+    width: 39rem;
+  }
+
+  .recipes_text > h3 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.28rem;
+    line-height: 1.28rem;
+    width: 33.88rem;
+    margin-bottom: 2rem;
+  }
+
+  .recipes_text > h2 {
+    width: 33.88rem;
+  }
+
+  /* DISHES */
+
+  .dishes {
+    grid-template-columns: repeat(1, 1fr);
+    padding: 0;
+    gap: 4rem;
+    margin-bottom: 2rem;
+    width: 39rem;
+  }
+
+  .dish1,
+  .dish2,
+  .dish3 {
+    height: 43.398rem;
+    width: 33.88rem;
+  }
+
+  .d1_img,
+  .d2_img,
+  .d3_img {
+    height: 22.602rem;
+    width: 33.88rem;
+  }
+
+  .dish_h3 {
+    margin-bottom: 3rem;
+  }
+
+  .dish_h3 h3 {
+    height: 1.64rem;
+    width: 10.38rem;
+    font-size: 0.96rem;
+    line-height: 0.96rem;
+  }
+
+  .dish_h2 h2 {
+    font-size: 1.92rem;
+    line-height: 1.92rem;
+  }
+
+  .plus {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .diets {
+    margin-left: -12rem;
+  }
+
+  .all_receipes {
+    font-size: 1.44rem;
+    line-height: 1.44rem;
+    width: 39rem;
+  }
+
+  /* REVIEWS */
+
+  .review_block {
+    height: 147.443rem;
+    width: 39rem;
+  }
+
+  .o_text {
+    width: 33.88rem;
+  }
+
+  .bth_once {
+    width: 33.88rem;
+  }
+
+  .bth_once h2 {
+    width: 33.88rem;
+  }
+
+  .left_side,
+  .right_side {
+    display: contents;
+  }
+
+  .peoples {
+    flex-direction: column;
+    width: 33.88rem;
+  }
+
+  .left_profiles {
+    width: 39rem;
+  }
+
+  .f_p {
+    order: 1;
+    margin: 4rem 0 0 2rem;
+  }
+
+  .s_p {
+    order: 2;
+    margin: 0 0 0 2rem;
+  }
+
+  .t_p {
+    order: 3;
+    margin: 0 0 0 2rem;
+  }
+
+  .fo_p {
+    order: 4;
+    margin: 0 0 0 2rem;
+  }
+
+  .gallery {
+    height: 29.65rem;
+    width: max-content;
+    grid-template-columns: repeat(4, 8.391rem);
+    grid-template-rows: repeat(3, 8.391rem);
+    gap: 1rem;
+  }
+
+  .right_gallery {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 29.65rem;
+    width: 39rem;
+    margin: 54rem 0 0 0;
+  }
+
+  .gallery div {
+    height: 8.391rem;
+    width: 8.391rem;
+  }
+
+  .gallery img {
+    height: 8.391rem;
+    width: 8.391rem;
+  }
+
+  /* PRICE */
+
+  .price_block {
+    height: 9.586rem;
+    width: 39rem;
+    margin: 10rem 0 10rem 0;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .price h3 {
+    width: 33.88rem;
+  }
+
+  .eat_fine {
+    width: 33.88rem;
+  }
+
+  .eat_fine h2 {
+    height: 7rem;
+    width: 33.88rem;
+  }
+
+  .price_card {
+    flex-direction: column;
+    height: 106.781rem;
+    width: 39rem;
+    margin: 0;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .p_card1,
+  .p_card2 {
+    height: 51.512rem;
+    width: 33.88rem;
+  }
+
+  .ac {
+    top: 8rem;
+    left: 12rem;
+  }
+
+  .p_card1 h4,
+  .p_card2 h4 {
+    width: 23.7rem;
+  }
+
+  .roster {
+    margin: 0 0 2rem 0;
+  }
+
+  .eat2 {
+    height: 7.04rem;
+    width: 26.122rem;
+  }
+
+  /* TARIFFS */
+
+  .tariffs_text {
+    width: 33.881rem;
+  }
+
+  .tariffs {
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    height: 86.268rem;
+    width: 39rem;
+    margin: 8rem 0 14rem 0;
+    gap: 4rem;
+  }
+
+  .t_circle {
+    height: 5.119rem;
+    width: 5.119rem;
+    font-size: 2.559rem;
+    padding: 1.3rem;
+  }
+
+  .t1,
+  .t2,
+  .t3,
+  .t4 {
+    width: 33.88rem;
+  }
+
+  .t1 h2,
+  .t2 h2,
+  .t3 h2,
+  .t4 h2 {
+    width: 33.881rem;
+  }
+
+  .t2,
+  .t4 {
+    padding-top: 0;
+  }
+
+  .t1 h3,
+  .t2 h3,
+  .t3 h3,
+  .t4 h3 {
+    width: 33.881rem;
+  }
+
+  /* DINNER */
+
+  .mobile_container {
+    width: 39rem;
+  }
+
+  .dinner_free {
+    height: 89.807rem;
+    width: 33.881rem;
+    flex-direction: column-reverse;
+  }
+
+  .dinner_img {
+    margin-left: 0;
+    border-top-right-radius: 1.1rem;
+    border-top-left-radius: 1.1rem;
+    border-bottom-right-radius: 0;
+    height: 25.6rem;
+    width: 33.881rem;
+  }
+
+  .d_text {
+    padding: 4rem 0 2rem 1rem;
+  }
+
+  .d_text h2 {
+    margin-bottom: 2.2rem;
+    width: 28.761rem;
+  }
+
+  .d_text h3 {
+    margin-bottom: 3rem;
+    width: 28.761rem;
+  }
+
+  .form_container {
+    margin: 6rem 0 0 0;
+  }
+
+  .form input {
+    height: 3.619rem;
+    width: 28.761rem;
+  }
+
+  .send {
+    height: 5.74rem;
+    width: 28.768rem;
+  }
+
+  /* FOOTER */
+
+  footer {
+    height: 61.08rem;
+    width: 39rem;
+  }
+
+  .base {
+    grid-template-columns: repeat(3, 8.734rem);
+    grid-template-rows: repeat(2, 15.22rem);
+    margin: 10rem 0 0 1rem;
+    gap: 2rem;
+  }
+
+  .base p {
+    width: 12.5rem;
+  }
+
+  .third_column {
+    order: 1;
+    margin-right: 5rem;
+  }
+
+  .fourth_column {
+    order: 2;
+    margin-right: 4rem;
+  }
+
+  .fifth_column {
+    order: 3;
+  }
+
+  .third_column,
+  .fourth_column,
+  .fifth_column {
+    height: 21.915rem;
+    width: 8.734rem;
+  }
+
+  .first_column {
+    order: 4;
+    height: 14.768rem;
+    width: 15.02rem;
+    margin: 4rem 0 0 6rem;
+  }
+
+  .second_column {
+    order: 5;
+    height: 14.759rem;
+    width: 15.022rem;
+    margin: 4rem 0 0 20rem;
+  }
+}
